@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<!-- saved from url=(0045)http://127.0.0.1:5500/index.html#certificates -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>M. Sasirekha | Portfolio</title>
+  <link href="./M. Sasirekha _ Portfolio_files/css2" rel="stylesheet">
+  <link rel="stylesheet" href="./M. Sasirekha _ Portfolio_files/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav>
+      <div class="logo">M. Sasirekha</div>
+      <ul class="nav-links">
+        <li><a href="http://127.0.0.1:5500/index.html#hero">Home</a></li>
+        <li><a href="http://127.0.0.1:5500/index.html#about">About</a></li>
+        <li><a href="http://127.0.0.1:5500/index.html#education">Education</a></li>
+        <li><a href="http://127.0.0.1:5500/index.html#certificates">Certificates</a></li>
+        <li><a href="http://127.0.0.1:5500/index.html#skills">Skills</a></li>
+        <li><a href="http://127.0.0.1:5500/index.html#projects">Projects</a></li>
+        <li><a href="http://127.0.0.1:5500/index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-content">
+      <h2>Hello, I'm Sasirekha 👋</h2>
+      <p>B.Tech Information Technology Student | Aspiring Full Stack Developer</p>
+      <a href="http://127.0.0.1:5500/index.html#contact" class="btn">Get in Touch</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I'm M. Sasirekha, a highly organized and hard-working individual pursuing a B.Tech in Information Technology.
+      I'm passionate about learning new technologies, gaining practical experience, and contributing to innovative IT projects.
+    </p>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education">
+    <h2>Education</h2>
+    <ul>
+      <li><b>B.Tech (IT)</b> – Muthayammal Engineering College, Anna University (8.24 CGPA, Pursuing 2027)</li>
+      <li><b>HSC</b> – Jayarani Girls Higher Secondary School (80%, 2023)</li>
+      <li><b>SSLC</b> – Jayarani Girls Higher Secondary School (70%, 2021)</li>
+    </ul>
+  </section>
+
+  <!-- Certificates Section -->
+  <section id="certificates">
+    <h2>Certificates</h2>
+    <div class="certificates-grid">
+      <div class="certificate-card">
+        <img src="./M. Sasirekha _ Portfolio_files/graduation-cap.svg" alt="Certificate" class="certificate-icon">
+        <h3>Web Development</h3>
+        <p>Completed comprehensive web development course</p>
+        <span class="certificate-date">2023</span>
+      </div>
+      <div class="certificate-card">
+        <img src="./M. Sasirekha _ Portfolio_files/images.webp" alt="Certificate" class="certificate-icon">
+        <h3>New Certificate</h3>
+        <p>A new certificate achievement.</p>
+        <span class="certificate-date">2024</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill">HTML5</div>
+      <div class="skill">CSS3</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">Python</div>
+      <div class="skill">Java</div>
+      <div class="skill">SQL</div>
+      <div class="skill">Git</div>
+      <div class="skill">React</div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <h3>Portfolio Website</h3>
+      <p>A responsive personal portfolio website built using HTML5, CSS3, and modern web development practices.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Feel free to reach out to me for any opportunities or collaborations.</p>
+    <p>Email: <a href="mailto:sasirekha@example.com">sasirekha@example.com</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2024 M. Sasirekha. All rights reserved.</p>
+  </footer>
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
